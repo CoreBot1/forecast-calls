@@ -1598,3 +1598,11 @@
 {"date_lodged":"2026-12-08","forecaster":"house_prior","nct":"NCT04380636","ticker":"MRK","direction":"success","probability":0.717,"resolution_window":["2027-03-31","2027-07-01"]}
 {"date_lodged":"2026-12-08","forecaster":"house-v2","nct":"NCT04380636","ticker":"MRK","direction":"fail","probability":0.453,"resolution_window":["2027-03-31","2027-07-01"]}
 {"date_lodged":"2026-12-08","forecaster":"house-v1c","nct":"NCT04380636","ticker":"MRK","direction":"success","probability":0.504,"resolution_window":["2027-03-31","2027-07-01"]}
+{"date_lodged":"2026-12-15","forecaster":"house_prior","nct":null,"ticker":"CTY","direction":"success","probability":0.645,"resolution_window":["2027-01-01","2027-04-03"]}
+{"date_lodged":"2026-12-15","forecaster":"house-v1c","nct":null,"ticker":"CTY","direction":"fail","probability":0.434,"resolution_window":["2027-01-01","2027-04-03"]}
+{"date_lodged":"2026-12-15","forecaster":"house_prior","nct":null,"ticker":"ARVN","direction":"success","probability":0.645,"resolution_window":["2027-06-30","2027-09-30"]}
+{"date_lodged":"2026-12-15","forecaster":"house-v1c","nct":null,"ticker":"ARVN","direction":"fail","probability":0.434,"resolution_window":["2027-06-30","2027-09-30"]}
+{"date_lodged":"2026-12-15","forecaster":"house_prior","nct":null,"ticker":"CTY","direction":"success","probability":0.645,"resolution_window":["2027-07-30","2027-10-30"]}
+{"date_lodged":"2026-12-15","forecaster":"house-v1c","nct":null,"ticker":"CTY","direction":"fail","probability":0.434,"resolution_window":["2027-07-30","2027-10-30"]}
+{"date_lodged":"2026-12-15","forecaster":"house_prior","nct":null,"ticker":"CTY","direction":"success","probability":0.645,"resolution_window":["2027-08-31","2027-12-01"]}
+{"date_lodged":"2026-12-15","forecaster":"house-v1c","nct":null,"ticker":"CTY","direction":"fail","probability":0.434,"resolution_window":["2027-08-31","2027-12-01"]}
